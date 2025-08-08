@@ -13,7 +13,7 @@ export function HealthMap() {
   return (
     <div className="relative h-full w-full">
       <Image
-        src="https://placehold.co/1200x800.png"
+        src="https://images.unsplash.com/photo-1588554339649-11a5c0a1372b?q=80&w=2070&auto=format&fit=crop"
         alt="Map of nearby health services"
         layout="fill"
         objectFit="cover"
