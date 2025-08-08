@@ -1,7 +1,7 @@
 import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { Card, CardHeader, CardTitle, CardDescription, CardContent } from "@/components/ui/card";
-import { ArrowRight, HeartPulse, Map, Stethoscope, BookOpen, BellRing } from "lucide-react";
+import { ArrowRight, HeartPulse, Map, Stethoscope, BookOpen, BellRing, ClipboardPlus } from "lucide-react";
 import { MainLayout } from "@/components/layout/main-layout";
 import Image from 'next/image';
 
@@ -17,6 +17,12 @@ const featureCards = [
     description: "Chat with volunteer doctors.",
     href: "/consult",
     icon: Stethoscope,
+  },
+   {
+    title: "Symptom Checker",
+    description: "Analyze symptoms with AI.",
+    href: "/symptom-checker",
+    icon: ClipboardPlus,
   },
   {
     title: "Health Resources",
@@ -79,7 +85,7 @@ export default function Home() {
         <div className="mt-6">
             <h2 className="mb-2 text-xl font-bold text-primary-foreground">Health Tip of the Day</h2>
             <Card className="overflow-hidden shadow-lg">
-                <Image src="https://placehold.co/600x200.png" alt="Health Tip" width={600} height={200} className="w-full object-cover" data-ai-hint="healthy lifestyle" />
+                <Image src="https://placehold.co/600x200.png" alt="Health Tip" width={600} height={200} className="w-full object-cover" data-ai-hint="healthy lifestyle yoga" />
                 <CardHeader>
                     <CardTitle>Stay Hydrated</CardTitle>
                     <CardDescription>Drinking enough water is crucial for maintaining energy levels, brain function, and overall health. Aim for 8 glasses a day!</CardDescription>

@@ -23,7 +23,7 @@ export default function ConsultPage() {
                     <AvatarFallback>{doctor.name.charAt(0)}</AvatarFallback>
                   </Avatar>
                   <div>
-                    <h3 className="text-lg font-bold text-primary-foreground">{doctor.name}</h3>
+                    <h3 className="font-bold text-primary-foreground">{doctor.name}</h3>
                     <p className="text-muted-foreground">{doctor.specialty}</p>
                     <div className="mt-1 flex items-center gap-2 text-sm">
                       <span className={`h-2 w-2 rounded-full ${doctor.isOnline ? 'bg-green-500' : 'bg-gray-400'}`}></span>

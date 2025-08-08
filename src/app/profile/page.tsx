@@ -14,12 +14,12 @@ export default function ProfilePage() {
           <CardContent className="pt-6">
             <div className="flex flex-col items-center space-y-4">
               <Avatar className="h-24 w-24 border-4 border-primary">
-                <AvatarImage src="https://placehold.co/100x100.png" alt="User" data-ai-hint="person smiling" />
+                <AvatarImage src="https://placehold.co/100x100.png" alt="User" data-ai-hint="woman smiling" />
                 <AvatarFallback>U</AvatarFallback>
               </Avatar>
               <div className="text-center">
-                <h2 className="text-2xl font-bold">User Name</h2>
-                <p className="text-muted-foreground">user.name@example.com</p>
+                <h2 className="text-2xl font-bold">Aaradhya Patil</h2>
+                <p className="text-muted-foreground">aaradhya.patil@example.com</p>
               </div>
             </div>
           </CardContent>
@@ -38,7 +38,7 @@ export default function ProfilePage() {
                 <Separator />
                 <div className="grid gap-2">
                     <Label htmlFor="emergency-contact-1">Emergency Contact 1</Label>
-                    <Input id="emergency-contact-1" placeholder="Name and phone number" defaultValue="Jane Doe - 123-456-7890"/>
+                    <Input id="emergency-contact-1" placeholder="Name and phone number" defaultValue="Rohan Patil - 123-456-7890"/>
                 </div>
                  <div className="grid gap-2">
                     <Label htmlFor="emergency-contact-2">Emergency Contact 2</Label>
