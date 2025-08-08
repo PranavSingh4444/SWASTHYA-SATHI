@@ -19,7 +19,6 @@ const languages = [
   { value: "Marathi", label: "Marathi" },
   { value: "Gujarati", label: "Gujarati" },
   { value: "Kannada", label: "Kannada" },
-  { value: "Malayalam", label: "Malayalam" },
   { value: "Punjabi", label: "Punjabi" },
   { value: "Urdu", label: "Urdu" },
 ];
