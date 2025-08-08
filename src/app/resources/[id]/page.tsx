@@ -1,7 +1,8 @@
+
 "use client";
 
 import Image from "next/image";
-import { notFound, useRouter } from "next/navigation";
+import { notFound } from "next/navigation";
 import { MainLayout } from "@/components/layout/main-layout";
 import { articles } from "@/lib/data";
 import { Card, CardContent } from "@/components/ui/card";
@@ -42,7 +43,7 @@ export default function ArticlePage({ params }: { params: { id: string } }) {
       setTranslatedContent(result.translatedContent);
     });
   };
-
+  
   const headerActions = (
     <div className="flex items-center gap-2">
        <Select onValueChange={setSelectedLanguage} value={selectedLanguage}>
@@ -63,6 +64,7 @@ export default function ArticlePage({ params }: { params: { id: string } }) {
             ) : (
               <Languages className="h-4 w-4" />
             )}
+            <span className="sr-only">Translate</span>
           </Button>
     </div>
   );
