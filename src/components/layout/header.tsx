@@ -30,7 +30,7 @@ export function Header({ title, showBackButton = false, actions }: HeaderProps) 
           </Button>
         )}
          {isSwasthyaSathi ? (
-          <h1 className="text-2xl font-extrabold tracking-tight uppercase text-red-600" style={{textShadow: '1px 1px 2px rgba(0,0,0,0.3)'}}>
+          <h1 className="text-2xl font-extrabold tracking-tight uppercase text-primary" style={{textShadow: '1px 1px 2px rgba(0,0,0,0.1)'}}>
             {title}
           </h1>
         ) : (

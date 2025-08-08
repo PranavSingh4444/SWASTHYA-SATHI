@@ -3,7 +3,7 @@ import { MainLayout } from "@/components/layout/main-layout";
 import { Card, CardContent } from "@/components/ui/card";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
-import { Stethoscope, Video } from "lucide-react";
+import { Stethoscope } from "lucide-react";
 import { doctors } from "@/lib/data";
 
 export default function ConsultPage() {
