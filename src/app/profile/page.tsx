@@ -14,7 +14,7 @@ export default function ProfilePage() {
           <CardContent className="pt-6">
             <div className="flex flex-col items-center space-y-4">
               <Avatar className="h-24 w-24 border-4 border-primary">
-                <AvatarImage src="https://placehold.co/100x100.png" alt="User" data-ai-hint="woman smiling" />
+                <AvatarImage src="https://placehold.co/100x100.png" alt="User" data-ai-hint="profile picture" />
                 <AvatarFallback>U</AvatarFallback>
               </Avatar>
               <div className="text-center">

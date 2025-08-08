@@ -85,7 +85,7 @@ export default function Home() {
         <div className="mt-6">
             <h2 className="mb-2 text-xl font-bold text-primary-foreground">Health Tip of the Day</h2>
             <Card className="overflow-hidden shadow-lg">
-                <Image src="https://placehold.co/600x200.png" alt="Health Tip" width={600} height={200} className="w-full object-cover" data-ai-hint="healthy lifestyle yoga" />
+                <Image src="https://placehold.co/600x200.png" alt="Health Tip" width={600} height={200} className="w-full object-cover" data-ai-hint="medical health" />
                 <CardHeader>
                     <CardTitle>Stay Hydrated</CardTitle>
                     <CardDescription>Drinking enough water is crucial for maintaining energy levels, brain function, and overall health. Aim for 8 glasses a day!</CardDescription>

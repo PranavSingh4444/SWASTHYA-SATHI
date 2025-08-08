@@ -18,7 +18,7 @@ export function HealthMap() {
         layout="fill"
         objectFit="cover"
         className="opacity-50"
-        data-ai-hint="city map"
+        data-ai-hint="street map"
       />
       <div className="absolute inset-0 flex flex-col p-4">
         <Card className="mb-4 bg-background/90 backdrop-blur-sm">
