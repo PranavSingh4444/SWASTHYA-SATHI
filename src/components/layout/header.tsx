@@ -12,6 +12,8 @@ type HeaderProps = {
 export function Header({ title, showBackButton = false }: HeaderProps) {
   const router = useRouter();
 
+  const isSwasthyaSathi = title === "Swasthya Sathi";
+
   return (
     <header className="sticky top-0 z-10 flex h-16 items-center justify-between border-b bg-background/80 px-4 backdrop-blur-sm">
       <div className="flex items-center gap-2">
@@ -26,7 +28,13 @@ export function Header({ title, showBackButton = false }: HeaderProps) {
             <span className="sr-only">Back</span>
           </Button>
         )}
-        <h1 className="text-xl font-bold text-primary-foreground">{title}</h1>
+         {isSwasthyaSathi ? (
+          <h1 className="text-2xl font-extrabold tracking-tight uppercase text-red-600" style={{textShadow: '1px 1px 2px rgba(0,0,0,0.3)'}}>
+            {title}
+          </h1>
+        ) : (
+          <h1 className="text-xl font-bold text-primary-foreground">{title}</h1>
+        )}
       </div>
     </header>
   );
