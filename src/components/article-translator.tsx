@@ -17,6 +17,11 @@ const languages = [
   { value: "Tamil", label: "Tamil" },
   { value: "Telugu", label: "Telugu" },
   { value: "Marathi", label: "Marathi" },
+  { value: "Gujarati", label: "Gujarati" },
+  { value: "Kannada", label: "Kannada" },
+  { value: "Malayalam", label: "Malayalam" },
+  { value: "Punjabi", label: "Punjabi" },
+  { value: "Urdu", label: "Urdu" },
 ];
 
 export default function ArticleTranslator({ articleContent }: ArticleTranslatorProps) {
