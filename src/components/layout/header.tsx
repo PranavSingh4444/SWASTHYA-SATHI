@@ -7,9 +7,10 @@ import { Button } from "@/components/ui/button";
 type HeaderProps = {
   title: string;
   showBackButton?: boolean;
+  actions?: React.ReactNode;
 };
 
-export function Header({ title, showBackButton = false }: HeaderProps) {
+export function Header({ title, showBackButton = false, actions }: HeaderProps) {
   const router = useRouter();
 
   const isSwasthyaSathi = title === "Swasthya Sathi";
@@ -36,6 +37,7 @@ export function Header({ title, showBackButton = false }: HeaderProps) {
           <h1 className="text-xl font-bold text-primary-foreground">{title}</h1>
         )}
       </div>
+      {actions && <div className="flex items-center gap-2">{actions}</div>}
     </header>
   );
 }
